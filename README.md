@@ -21,11 +21,11 @@ Après plusieurs années sur le terrain dans le service et la vente, je me réor
 <img src="assets/divider.svg" alt="" width="100%">
 
 ## 🗡️ Compétences
-<img src="assets/souligne.svg" width="140" alt="">
+
 
 *Ce que j'ai déjà vu en formation, puis ce qui arrive (⏳).*
 
-**Langages**<br><img src="assets/souligne.svg" width="70" alt="">
+**Langages**
 
 ![Java](https://img.shields.io/badge/Java-262843?style=flat-square&logo=openjdk&logoColor=e0454f)
 ![Java POO](https://img.shields.io/badge/Java_POO-262843?style=flat-square&logo=openjdk&logoColor=e0454f)
@@ -33,19 +33,18 @@ Après plusieurs années sur le terrain dans le service et la vente, je me réor
 ![CSS3](https://img.shields.io/badge/CSS3-262843?style=flat-square&logo=css3&logoColor=e0454f)
 ![JavaScript](https://img.shields.io/badge/JavaScript-262843?style=flat-square&logo=javascript&logoColor=e0454f)
 
-*⏳ À venir*
-
+*⏳*
 ![PHP](https://img.shields.io/badge/PHP-262843?style=flat-square&logo=php&logoColor=e0454f)
 ![SQL](https://img.shields.io/badge/SQL-262843?style=flat-square)
 ![XML](https://img.shields.io/badge/XML-262843?style=flat-square)
 
-**Frameworks & bibliothèques**<br><img src="assets/souligne.svg" width="70" alt="">
+
+**Frameworks & bibliothèques**
 
 ![jQuery](https://img.shields.io/badge/jQuery-262843?style=flat-square&logo=jquery&logoColor=e0454f)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-262843?style=flat-square&logo=bootstrap&logoColor=e0454f)
 
-*⏳ À venir*
-
+*⏳*
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-262843?style=flat-square&logo=springboot&logoColor=e0454f)
 ![Symfony](https://img.shields.io/badge/Symfony-262843?style=flat-square&logo=symfony&logoColor=e0454f)
 ![Angular](https://img.shields.io/badge/Angular-262843?style=flat-square&logo=angular&logoColor=e0454f)
@@ -53,18 +52,16 @@ Après plusieurs années sur le terrain dans le service et la vente, je me réor
 ![Doctrine](https://img.shields.io/badge/Doctrine_ORM-262843?style=flat-square&logo=doctrine&logoColor=e0454f)
 ![WordPress](https://img.shields.io/badge/WordPress-262843?style=flat-square&logo=wordpress&logoColor=e0454f)
 
-**Bases de données**<br><img src="assets/souligne.svg" width="70" alt="">
+**Bases de données**
 
-*⏳ À venir*
-
+*⏳*
 ![SQL Server](https://img.shields.io/badge/SQL_Server-262843?style=flat-square&logo=microsoftsqlserver&logoColor=e0454f)
 ![MySQL](https://img.shields.io/badge/MySQL-262843?style=flat-square&logo=mysql&logoColor=e0454f)
 ![MongoDB](https://img.shields.io/badge/MongoDB-262843?style=flat-square&logo=mongodb&logoColor=e0454f)
 
-**Outils & environnements**<br><img src="assets/souligne.svg" width="70" alt="">
+**Outils & environnements**
 
-*⏳ À venir*
-
+*⏳*
 ![Git](https://img.shields.io/badge/Git-262843?style=flat-square&logo=git&logoColor=e0454f)
 ![Docker](https://img.shields.io/badge/Docker-262843?style=flat-square&logo=docker&logoColor=e0454f)
 ![VS Code](https://img.shields.io/badge/VS_Code-262843?style=flat-square&logo=visualstudiocode&logoColor=e0454f)
