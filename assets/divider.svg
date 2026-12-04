@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 44" width="1280" height="44" role="img" aria-labelledby="t d"><title id="t">Séparateur</title><desc id="d">Filet gothique rouge orné d'un quatre-feuilles</desc>
+<defs><linearGradient id="fl" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="600" y2="0"><stop offset="0" stop-color="#e0454f" stop-opacity="0"/><stop offset="1" stop-color="#e0454f" stop-opacity="1"/></linearGradient>
+<linearGradient id="fr" gradientUnits="userSpaceOnUse" x1="1200" y1="0" x2="680" y2="0"><stop offset="0" stop-color="#e0454f" stop-opacity="0"/><stop offset="1" stop-color="#e0454f" stop-opacity="1"/></linearGradient></defs>
+<line x1="80" y1="22" x2="598" y2="22" stroke="url(#fl)" stroke-width="2"/>
+<line x1="1200" y1="22" x2="682" y2="22" stroke="url(#fr)" stroke-width="2"/>
+<line x1="260" y1="29" x2="598" y2="29" stroke="url(#fl)" stroke-width="1" stroke-opacity=".5"/>
+<line x1="1020" y1="29" x2="682" y2="29" stroke="url(#fr)" stroke-width="1" stroke-opacity=".5"/>
+<polygon points="640,5 657,22 640,39 623,22" fill="none" fill-opacity="1.0" stroke="#e0454f" stroke-width="1.6"/>
+<path d="M645.2 16.8 A5.2 5.2 0 0 1 645.2 27.2 A5.2 5.2 0 0 1 634.8 27.2 A5.2 5.2 0 0 1 634.8 16.8 A5.2 5.2 0 0 1 645.2 16.8 Z" fill="none" stroke="#e0454f" stroke-width="1.8" stroke-opacity="1.0" stroke-linejoin="round"/>
+<polygon points="604,18.4 607.6,22 604,25.6 600.4,22" fill="#e0454f" fill-opacity="1.0" stroke="none" stroke-width="1.2"/>
+<polygon points="676,18.4 679.6,22 676,25.6 672.4,22" fill="#e0454f" fill-opacity="1.0" stroke="none" stroke-width="1.2"/>
+<polygon points="588,19.8 590.2,22 588,24.2 585.8,22" fill="#8f2a33" fill-opacity="1.0" stroke="none" stroke-width="1.2"/>
+<polygon points="692,19.8 694.2,22 692,24.2 689.8,22" fill="#8f2a33" fill-opacity="1.0" stroke="none" stroke-width="1.2"/>
+</svg>
